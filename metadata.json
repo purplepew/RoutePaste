@@ -1,0 +1,6 @@
+{
+  "name": "RoutePaste",
+  "description": "Turn pasted LLM transit and commute responses containing coordinates into an interactive map with road-snapping, multi-leg timelines, and saved route history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

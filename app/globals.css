@@ -1,0 +1,28 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Custom MapLibre Popup overrides for clean theme integration */
+.maplibregl-popup-content {
+  padding: 0 !important;
+  border-radius: 12px !important;
+  overflow: hidden;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.25), 0 8px 10px -6px rgba(15, 23, 42, 0.15) !important;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: transparent !important;
+}
+
+.maplibregl-popup-close-button {
+  padding: 4px 8px !important;
+  font-size: 16px !important;
+  color: #64748b !important;
+  right: 4px !important;
+  top: 4px !important;
+  border-radius: 6px !important;
+}
+
+.maplibregl-popup-close-button:hover {
+  background-color: rgba(148, 163, 184, 0.15) !important;
+  color: #0f172a !important;
+}
